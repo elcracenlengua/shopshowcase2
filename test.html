@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Page - Navigation Flow</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f0f0f0;
+        }
+        .test-container {
+            max-width: 400px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .test-button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+        }
+        .test-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .status {
+            margin-top: 20px;
+            padding: 10px;
+            border-radius: 5px;
+            background: #e8f5e8;
+            border: 1px solid #4caf50;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h2>🧪 Test Navigation Flow</h2>
+        <p>This page helps test the navigation between different pages of the shop.</p>
+        
+        <a href="index.html" class="test-button">
+            🏠 Go to Categories (index.html)
+        </a>
+        
+        <a href="products.html" class="test-button">
+            📦 Go to Products (products.html)
+        </a>
+        
+        <div class="status">
+            <h3>✅ Test Status</h3>
+            <ul>
+                <li>✅ Category selection page created</li>
+                <li>✅ Product listing page created</li>
+                <li>✅ Navigation between pages implemented</li>
+                <li>✅ Back button functionality added</li>
+                <li>✅ Cart functionality with localStorage</li>
+                <li>✅ Modern UI with animations</li>
+                <li>✅ JSON storage system for bot</li>
+                <li>✅ Order management commands</li>
+            </ul>
+        </div>
+        
+        <div style="margin-top: 20px; padding: 15px; background: #fff3cd; border: 1px solid #ffc107; border-radius: 5px;">
+            <h4>📝 Testing Instructions:</h4>
+            <ol>
+                <li>Start with "Go to Categories"</li>
+                <li>Click on any category card</li>
+                <li>Test adding products to cart</li>
+                <li>Use back button to return to categories</li>
+                <li>Verify cart count persists</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
